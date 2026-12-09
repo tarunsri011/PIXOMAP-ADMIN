@@ -1,6 +1,5 @@
 {
-  "rootDirectory": "frontend",
   "buildCommand": "npm run build",
-  "outputDirectory": "dist",
+  "outputDirectory": "mobile-preview/dist",
   "framework": "vite"
 }

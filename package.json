@@ -1,0 +1,7 @@
+{
+  "name": "pixomaps-root",
+  "private": true,
+  "scripts": {
+    "build": "cd mobile-preview && npm install && npm run build"
+  }
+}
