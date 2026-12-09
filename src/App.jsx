@@ -18,8 +18,9 @@ export default function App() {
   ]);
 
   useEffect(() => {
-    // Fetch venues from local FastAPI backend
-    fetch('http://localhost:8000/api/venues/')
+    // Fetch venues from backend or fallback to mock data
+    const apiBase = window.location.hostname === 'localhost' ? 'http://localhost:8000' : '';
+    fetch(`${apiBase}/api/venues/`)
       .then(res => res.json())
       .then(data => {
         if (Array.isArray(data)) setVenues(data);
